@@ -7,15 +7,6 @@ void square_value() {
     (void)square;
 }
 
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
 void bit_flip() {
     unsigned int n = 0b1100u;
     unsigned int flipped = n ^ 0b1111u;
@@ -32,17 +23,16 @@ void char_frequency() {
 }
 
 extern "C" int bright_meadow();
-extern "C" void gentle_willow();
-extern "C" void placid_marble();
-extern "C" void placid_ripple();
+extern "C" void vivid_meadow();
+extern "C" void serene_compass();
+extern "C" void noble_harbor();
 
 int main() {
     square_value();
-    is_palindrome();
     bit_flip();
     char_frequency();
-    gentle_willow();
-    placid_marble();
-    placid_ripple();
+    vivid_meadow();
+    serene_compass();
+    noble_harbor();
     return bright_meadow();
 }
